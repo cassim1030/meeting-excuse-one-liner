@@ -1,12 +1,5 @@
-# meeting-excuse-one-liner
-
-One-liner contest entry about a meeting excuse.
-
-## Owner
-
-[@cassim1030](https://github.com/cassim1030)
-
-## Entry
-
-See `entry.txt` for the entry text and `main.ts` for the entry code. See `HANDOVER.md` for handover notes.
-
+# Excuse for Missing a Meeting
+[![make.fun](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65.svg)](https://make.fun/c/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
+[![rank](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/cassim1030/meeting-excuse-one-liner/rank.svg)](https://make.fun/c/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
+[![reward](https://make.fun/badge/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65/cassim1030/meeting-excuse-one-liner/reward.svg)](https://make.fun/c/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65)
+Run: `MAKEFUN_OUTPUT_DIR=/output node main.ts`
